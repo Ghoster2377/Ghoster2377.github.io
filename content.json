@@ -1,6 +1,9 @@
 {
   "data": {
-    "schemaVersion": 24
+    "schemaVersion": 24,
+    "gta6Banner": {
+      "enabled": false
+    }
   },
-  "updated_at": "2026-12-01T22:21:33.397Z"
+  "updated_at": "2026-12-01T22:41:13.596Z"
 }
